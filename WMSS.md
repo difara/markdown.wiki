@@ -62,7 +62,7 @@ python manage.py runserver
 ```
 
 * Akses `localhost:8000/summarizer/summary` untuk membuka tampilan utama seperti berikut,
-![index](/uploads/1783851bd1f6a1dd08cae4c60a0ab30a/index.PNG)
+![index](https://git.stis.ac.id/difara-kent/WMSS-LDASummarizer/uploads/1783851bd1f6a1dd08cae4c60a0ab30a/index.PNG)
 
 * Setelah dimasukan berita dan judul, akan muncul hasil sebagai berikut,
-![hasil](/uploads/ebed270291cb2bfeb88a018a95d10336/hasil.PNG)
+![hasil](https://git.stis.ac.id/difara-kent/WMSS-LDASummarizer/uploads/ebed270291cb2bfeb88a018a95d10336/hasil.PNG)
